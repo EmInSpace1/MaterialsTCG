@@ -17,7 +17,7 @@
     "deckRulesets": {
       "Standard": {
         "general": {
-          "min": 30,
+          "min": 40,
           "maxPerCard": 3
         },
         "categories": [
@@ -43,7 +43,11 @@
         "drawPerTurn": 0,
         "sharedTurn": true
       },
-      "countersStartingValues": [],
+      "defaultNotes": "",
+      "tokens": [],
+      "countersStartingValues": [
+        "20"
+      ],
       "sections": {
         "customSections": [
           "Monsters_1",
